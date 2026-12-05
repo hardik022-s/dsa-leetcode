@@ -64,4 +64,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/hardik022-s/dsa-leetcode/tree/master/1051-height-checker) |
+## String
+|  |
+| ------- |
+| [0058-length-of-last-word](https://github.com/hardik022-s/dsa-leetcode/tree/master/0058-length-of-last-word) |
 <!---LeetCode Topics End-->
