@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/hardik022-s/dsa-leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/hardik022-s/dsa-leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/hardik022-s/dsa-leetcode/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/hardik022-s/dsa-leetcode/tree/master/0189-rotate-array) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/hardik022-s/dsa-leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/hardik022-s/dsa-leetcode/tree/master/0006-zigzag-conversion) |
 | [0058-length-of-last-word](https://github.com/hardik022-s/dsa-leetcode/tree/master/0058-length-of-last-word) |
 ## Binary Search
@@ -87,4 +89,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/hardik022-s/dsa-leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0268-missing-number](https://github.com/hardik022-s/dsa-leetcode/tree/master/0268-missing-number) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/hardik022-s/dsa-leetcode/tree/master/0005-longest-palindromic-substring) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/hardik022-s/dsa-leetcode/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
